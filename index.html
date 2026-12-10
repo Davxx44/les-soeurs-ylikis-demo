@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les Sœurs Ylikis — Cuisine franco-comorienne · Paris 8e</title>
+<meta name="description" content="Les Sœurs Ylikis, cuisine franco-comorienne faite maison par deux sœurs, 7 rue de Miromesnil, Paris 8e. Sur place, à emporter, traiteur et événements privés.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1539755530862-00f623c00f52?w=1100&q=75&auto=format&fit=crop">
+<style>
+:root{--mer:#0c7f8c;--mer2:#085c66;--ylang:#f6c945;--hibis:#d63a6a;--vanille:#fbf4e2;--encre:#12303a;--corail:#f08a5d;--sable:#f1e3c3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--vanille);color:var(--encre);line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:17px}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{width:min(1180px,91vw);margin:auto}
+.yo{font-family:"Young Serif",Georgia,serif;font-weight:400}
+/* motif kanga */
+.kanga{height:22px;background:repeating-linear-gradient(90deg,var(--hibis) 0 22px,var(--ylang) 22px 30px,var(--mer) 30px 52px,var(--vanille) 52px 60px,var(--encre) 60px 66px,var(--vanille) 66px 74px)}
+.kanga.t{height:12px}
+header{background:var(--vanille);position:sticky;top:0;z-index:40;border-bottom:1.5px solid var(--encre)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-family:"Young Serif";font-size:1.5rem;text-decoration:none;line-height:1}
+.logo span{color:var(--hibis)}
+nav{display:flex;gap:26px;align-items:center;font-weight:500;font-size:.96rem}
+nav a{text-decoration:none}nav a:hover{color:var(--hibis)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:99px;background:var(--hibis);color:#fff!important;font-weight:600;text-decoration:none;transition:.25s;border:2px solid var(--hibis)}
+.btn:hover{background:var(--encre);border-color:var(--encre);transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--encre)!important;border-color:var(--encre)}.btn.o:hover{background:var(--encre);color:#fff!important}
+.btn.y{background:var(--ylang);border-color:var(--ylang);color:var(--encre)!important}.btn.y:hover{background:#fff;border-color:#fff}
+/* hero */
+.hero{background:var(--mer);color:#fff;position:relative;overflow:hidden;min-height:calc(100vh - 106px);display:flex;align-items:center;padding:60px 0 70px}
+.hero::before{content:"";position:absolute;width:720px;height:720px;border-radius:50%;background:var(--mer2);right:-180px;top:-160px}
+.hero::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--ylang);left:-120px;bottom:-130px;opacity:.95}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.press{display:inline-block;background:var(--ylang);color:var(--encre);border-radius:99px;padding:6px 16px;font-size:.84rem;font-weight:600;margin-bottom:20px}
+.hero h1{font-family:"Young Serif";font-weight:400;font-size:clamp(3.2rem,7vw,6.4rem);line-height:.98;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--ylang);display:block}
+.hero p{font-size:1.14rem;max-width:480px;opacity:.95}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero .btn.o{color:#fff!important;border-color:#fff}.hero .btn.o:hover{background:#fff;color:var(--encre)!important}
+.collage{position:relative;height:520px}
+.collage .a,.collage .b,.collage .c{position:absolute;overflow:hidden;border:5px solid var(--vanille)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .a{inset:0 70px 90px 0;border-radius:260px 260px 28px 28px}
+.collage .b{width:210px;height:210px;border-radius:50%;right:0;top:44px}
+.collage .c{width:230px;height:170px;border-radius:24px;right:20px;bottom:0;transform:rotate(4deg)}
+.badge{position:absolute;left:-18px;bottom:34px;background:var(--hibis);color:#fff;padding:12px 20px;border-radius:18px;font-family:"Young Serif";font-size:1.05rem;transform:rotate(-5deg);box-shadow:0 8px 0 rgba(0,0,0,.18)}
+/* histoire */
+section{padding:100px 0}
+h2{font-family:"Young Serif";font-weight:400;font-size:clamp(2.2rem,4.6vw,3.7rem);line-height:1.05;margin-bottom:18px}
+h2 em{font-style:normal;color:var(--hibis)}
+.over{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mer);margin-bottom:8px}
+.hist{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.duo{position:relative;height:430px}
+.duo .c1,.duo .c2{position:absolute;width:290px;height:290px;border-radius:50%;overflow:hidden;border:5px solid var(--encre)}
+.duo .c1{left:0;top:0;background:var(--hibis)}.duo .c2{right:0;bottom:0;background:var(--ylang)}
+.duo img{width:100%;height:100%;object-fit:cover}
+.duo .and{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;background:var(--vanille);width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-family:"Young Serif";font-size:1.8rem;border:3px solid var(--encre);color:var(--hibis)}
+.hist p{margin-bottom:14px;font-size:1.06rem;max-width:560px}
+.quote{margin-top:22px;border-left:5px solid var(--ylang);padding:6px 0 6px 18px;font-family:"Young Serif";font-size:1.18rem;line-height:1.35}
+.quote small{display:block;margin-top:6px;font-family:Outfit;font-size:.82rem;opacity:.7}
+/* carte */
+.carte{background:var(--sable);border-top:1.5px solid var(--encre);border-bottom:1.5px solid var(--encre)}
+.carte-head{text-align:center;max-width:640px;margin:0 auto 50px}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.bloc{background:var(--vanille);border:2px solid var(--encre);border-radius:26px;overflow:hidden;box-shadow:7px 7px 0 var(--encre)}
+.bloc h3{font-family:"Young Serif";font-weight:400;font-size:1.5rem;padding:14px 26px;color:#fff}
+.bloc.e h3{background:var(--mer)}.bloc.p h3{background:var(--hibis)}
+.bloc ul{padding:10px 26px 20px}
+.bloc li{list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:11px 0;border-bottom:1.5px dashed rgba(18,48,58,.25)}
+.bloc li:last-child{border:0}
+.bloc li small{display:block;font-size:.84rem;opacity:.7}
+.bloc li b{font-family:"Young Serif";font-weight:400;font-size:1.15rem;white-space:nowrap;color:var(--hibis)}
+.bloc.e li b{color:var(--mer2)}
+.formule{grid-column:1/-1;display:flex;gap:28px;align-items:center;flex-wrap:wrap;background:var(--encre);color:#fff;border-radius:26px;padding:26px 34px}
+.formule .yo{font-size:1.6rem;color:var(--ylang)}
+.formule p{flex:1;min-width:240px;opacity:.9}
+.formule .big{font-family:"Young Serif";font-size:2.6rem;color:var(--ylang);line-height:1}
+.carte .nota{text-align:center;margin-top:24px;font-size:.84rem;opacity:.7}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
+.photos div{aspect-ratio:4/3;border-radius:22px;overflow:hidden;border:2px solid var(--encre)}
+.photos img{width:100%;height:100%;object-fit:cover}
+/* services */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+.sv{border-radius:26px;padding:32px;position:relative;overflow:hidden;border:2px solid var(--encre)}
+.sv:nth-child(1){background:var(--ylang)}.sv:nth-child(2){background:var(--corail)}.sv:nth-child(3){background:var(--mer);color:#fff}
+.sv .n{font-family:"Young Serif";font-size:3.4rem;line-height:1;opacity:.35}
+.sv h3{font-family:"Young Serif";font-weight:400;font-size:1.6rem;margin:6px 0 8px}
+.sv a.btn{margin-top:16px;padding:10px 20px;font-size:.9rem}
+.sv:nth-child(3) .btn.o{color:#fff!important;border-color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{background:#fff;border:1.5px solid var(--encre);border-radius:99px;padding:6px 16px;font-size:.9rem}
+/* infos */
+.infos{background:var(--mer2);color:#fff}
+.i-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.infos h3{font-family:"Young Serif";font-weight:400;font-size:1.4rem;color:var(--ylang);margin:20px 0 6px}
+.infos h3:first-of-type{margin-top:0}
+.infos table{border-collapse:collapse;width:100%;max-width:430px}
+.infos td{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.25)}.infos td:last-child{text-align:right}
+.infos .map iframe{width:100%;min-height:400px;height:100%;border:0;border-radius:26px;filter:saturate(.8)}
+footer{background:var(--encre);color:var(--vanille);padding:26px 0;font-size:.84rem}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.mcta{display:none}
+.rv{opacity:0;transform:translateY(24px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:920px){
+ nav a:not(.btn){display:none}
+ .hero{padding:44px 0 56px}
+ .hero-grid,.hist,.menu-grid,.i-grid{grid-template-columns:1fr;gap:40px}
+ .collage{height:430px;max-width:400px;margin:auto;width:100%}.collage .b{width:140px;height:140px}.collage .c{width:160px;height:120px}.collage .a{inset:0 50px 70px 0}
+ section{padding:70px 0}
+ .duo{height:370px;max-width:380px;margin:auto}.duo .c1,.duo .c2{width:230px;height:230px}
+ .serv-grid{grid-template-columns:1fr}.photos{grid-template-columns:1fr 1fr}.photos div:last-child{display:none}
+ .mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;gap:10px;padding:10px;background:var(--vanille);border-top:1.5px solid var(--encre)}
+ .mcta a{flex:1;justify-content:center;padding:12px}
+ footer{padding-bottom:84px}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="kanga t"></div>
+<header><div class="wrap"><a class="logo" href="#">Les <span>Sœurs</span> Ylikis</a>
+ <nav><a href="#histoire">Notre histoire</a><a href="#carte">La carte</a><a href="#services">Traiteur</a><a href="#infos">Venir</a><a class="btn" href="https://lessoeursylikis-paris.eatbu.com/?lang=fr" target="_blank" rel="noopener">Commander</a></nav>
+</div></header>
+
+<section class="hero" style="padding:60px 0 70px"><div class="wrap hero-grid">
+ <div>
+  <span class="press">Cuisine franco-comorienne · Paris 8e</span>
+  <h1>La cuisine de<em>deux sœurs.</em></h1>
+  <p>Des recettes faites maison, une table généreuse et l'hospitalité comorienne au cœur du quartier Miromesnil. Sur place, à emporter, ou pour toutes vos réceptions.</p>
+  <div class="ctas"><a class="btn y" href="https://lessoeursylikis-paris.eatbu.com/?lang=fr" target="_blank" rel="noopener">Commander à emporter</a><a class="btn o" href="#carte">Voir la carte</a></div>
+ </div>
+ <div class="collage">
+  <div class="a"><img src="https://images.unsplash.com/photo-1539755530862-00f623c00f52?w=1100&q=75&auto=format&fit=crop" alt="Plats maison servis dans des bols"></div>
+  <div class="b"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=70&auto=format&fit=crop" alt="Salade fraîche"></div>
+  <div class="c"><img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=500&q=70&auto=format&fit=crop" alt="Tiramisu"></div>
+  <div class="badge">Fait maison</div>
+ </div>
+</div></section>
+<div class="kanga"></div>
+
+<section id="histoire"><div class="wrap hist">
+ <div class="duo rv"><div class="c1"><img loading="lazy" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=70&auto=format&fit=crop" alt="Plat mijoté aux épices"></div><div class="and">&amp;</div><div class="c2"><img loading="lazy" src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=600&q=70&auto=format&fit=crop" alt="Plat en sauce"></div></div>
+ <div class="rv">
+  <div class="over">Notre histoire</div>
+  <h2>Un air des <em>Comores</em> rue de Miromesnil</h2>
+  <p>Les Sœurs Ylikis, c'est d'abord deux sœurs aux fourneaux. Une cuisine familiale et faite maison, servie avec générosité et avec l'hospitalité comorienne : ici, chacun doit se sentir accueilli.</p>
+  <p>Leur carte mêle saveurs comoriennes et touches françaises : samoussas, crevettes à l'avocat, manioc ou patate douce accompagnés de poisson ou de poulet, riz au matapa… et un tiramisu pour finir.</p>
+  <div class="quote">« Chez les Sœurs Ylikis, à Miromesnil, un vent comorien souffle »<small>Titre d'un article de Télérama · et «&nbsp;discrète pépite comorienne du 8e&nbsp;» (L'Essentiel, novembre 2026)</small></div>
+ </div>
+</div></section>
+
+<section class="carte" id="carte"><div class="wrap">
+ <div class="carte-head rv"><div class="over">La carte</div><h2>À table, <em>sans façon</em></h2><p>Un aperçu des plats de la maison. Les prix sont ceux de la carte en ligne, à titre indicatif.</p></div>
+ <div class="menu-grid rv">
+  <div class="bloc e"><h3>Pour commencer</h3><ul>
+   <li><span>Samoussas</span><b>7,90 €</b></li>
+   <li><span>Crevettes &amp; avocat</span><b>8,90 €</b></li>
+   <li><span>Salade de quinoa</span><b>7,90 €</b></li>
+   <li><span>Houmous</span><b>7,90 €</b></li></ul></div>
+  <div class="bloc p"><h3>Les plats</h3><ul>
+   <li><span>Manioc ou patate douce<small>avec poisson ou poulet</small></span><b>dès 16,90 €</b></li>
+   <li><span>Tarte aux légumes</span><b>14,90 €</b></li>
+   <li><span>Riz au matapa</span><b>18,90 €</b></li>
+   <li><span>Riz pilaf<small>au poulet ou à la viande</small></span><b>dès 16,90 €</b></li></ul></div>
+  <div class="formule"><span class="yo">Formule du midi</span><p>Entrée, plat et dessert au déjeuner, pour environ 30 €. À la carte, comptez en général 20 à 30 € par personne.</p><div class="big">≈ 30 €</div></div>
+ </div>
+ <p class="nota">Prix et formule indicatifs, susceptibles d'évoluer. Desserts et boissons : voir la carte sur place.</p>
+ <div class="photos rv">
+  <div><img loading="lazy" src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=700&q=70&auto=format&fit=crop" alt="Salades colorées"></div>
+  <div><img loading="lazy" src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=700&q=70&auto=format&fit=crop" alt="Soupe"></div>
+  <div><img loading="lazy" src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=700&q=70&auto=format&fit=crop" alt="Poisson en sauce"></div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <div class="over">Au-delà de la table</div><h2>Sur place, à emporter, <em>pour vos fêtes</em></h2>
+ <div class="serv-grid rv">
+  <div class="sv"><div class="n">01</div><h3>À emporter</h3><p>Commandez en ligne et venez récupérer vos plats maison.</p><a class="btn o" href="https://lessoeursylikis-paris.eatbu.com/?lang=fr" target="_blank" rel="noopener">Commander</a></div>
+  <div class="sv"><div class="n">02</div><h3>Traiteur</h3><p>Un service traiteur pour vos repas de famille, de bureau ou vos fêtes.</p><a class="btn o" href="mailto:soeursylikis@gmail.com?subject=Traiteur">Nous écrire</a></div>
+  <div class="sv"><div class="n">03</div><h3>Événements privés</h3><p>Anniversaires, retrouvailles, célébrations : parlons de votre projet.</p><a class="btn o" href="tel:+33615985127">Appeler</a></div>
+ </div>
+ <div class="chips rv"><span>Terrasse</span><span>Coin enfants</span><span>Climatisation</span><span>Wifi</span><span>Tickets Restaurant acceptés</span><span>Carte bancaire · sans contact · Apple Pay</span></div>
+</div></section>
+
+<section class="infos" id="infos"><div class="wrap i-grid">
+ <div class="rv">
+  <div class="over" style="color:var(--ylang)">Nous trouver</div><h2>Venez <em style="color:var(--ylang)">nous voir</em></h2>
+  <h3>Adresse</h3><p>7 rue de Miromesnil<br>75008 Paris · quartier Miromesnil</p>
+  <h3>Horaires</h3>
+  <table><tr><td>Lundi – Vendredi</td><td>11h – 22h</td></tr><tr><td>Samedi</td><td>12h – 23h</td></tr><tr><td>Dimanche</td><td>Fermé</td></tr></table>
+  <h3>Contact</h3><p><a href="tel:+33615985127">+33 6 15 98 51 27</a><br><a href="mailto:soeursylikis@gmail.com">soeursylikis@gmail.com</a><br><a href="https://lessoeursylikis-paris.eatbu.com/?lang=fr" target="_blank" rel="noopener">Réserver ou commander en ligne →</a><br><a href="https://www.instagram.com/lessoeursylikis" target="_blank" rel="noopener">Instagram</a></p>
+ </div>
+ <div class="map rv"><iframe loading="lazy" title="Plan" src="https://www.google.com/maps?q=7+rue+de+Miromesnil,+75008+Paris&output=embed"></iframe></div>
+</div></section>
+<div class="kanga"></div>
+<footer><div class="wrap"><span><b>Les Sœurs Ylikis</b> · 7 rue de Miromesnil, Paris 8e</span><span>Site de démonstration non officiel · Démo réalisée par <b>David Oliver</b></span></div></footer>
+<div class="mcta"><a class="btn o" href="tel:+33615985127">Appeler</a><a class="btn" href="https://lessoeursylikis-paris.eatbu.com/?lang=fr" target="_blank" rel="noopener">Commander</a></div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
